@@ -37,6 +37,7 @@
     width: 100%;
     position: fixed;
     top: 15px;
+    z-index: 9999;
 }
 .nav-content{
     background-color: white;
@@ -114,5 +115,56 @@
 
 
 /* ------------------------- Start Hero Section ------------------------- */
+.hero-background{
+    background-color: #FFF085;
+    width: 100%;
+    height: 800px;
+    position: absolute;
+    z-index: 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.shape1{
+    background-color: #E5D877;
+    width: 150px;
+    height: 150px;
+    position: absolute;
+    top: 50px;
+    left: 50px;
+    transform: rotate(15deg);
+}
+.shape2{
+    background-color: #FFDC7D;
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    right: 100px;
+    top: 200px;
+    transform: rotate(45deg);
+}
+.shape3{
+    background-color: #E9E591;
+    width: 150px;
+    height: 150px;
+    position: absolute;
+    bottom: 90px;
+    left: 500px;
+    transform: rotate(45deg);
+}
+
+
+
+
+.hero-section{
+    padding: 200px 0px 100px;
+    position: relative;
+    z-index: 1;
+}
+.hero-section .container{
+    background-color: teal;
+    height: 500px;
+
+}
 
 /* ------------------------- End Hero Section ------------------------- */
