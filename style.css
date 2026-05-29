@@ -1,0 +1,118 @@
+/* ------------------------------ Start General ------------------------------ */
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Exo", sans-serif;
+    color: black;
+}
+
+.section{
+    padding: 100px 0px;
+}
+
+.container{
+    width: 80%;
+    margin: auto;
+}
+
+.pill{
+    border-radius: 999px;
+}
+
+*::selection{
+    background-color: #FFD15B;
+    color: black;
+}
+/* ------------------------------ End General ------------------------------ */
+
+
+
+
+
+
+
+/* ------------------------------ Start Navbar ------------------------------ */
+.nav{
+    width: 100%;
+    position: fixed;
+    top: 15px;
+}
+.nav-content{
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 15px;
+    padding: 12px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav a{
+    text-decoration: none;
+}
+
+
+.nav h1{
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 32px;
+}
+.nav h1 span{
+    color: #f97200;
+}
+
+
+.nav ul{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.nav ul i{
+    font-size: 12px;
+}
+.nav li{
+    list-style: none;
+}
+.nav li a{
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    transition: color 0.1s;
+}
+.nav li a:hover{
+    color: #ff7a50;
+}
+
+
+.nav button{
+    background-color: #FFD15B;
+    padding: 8px 16px;
+    border: 2px black solid;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 20px;
+    position: relative;
+    transition: transform 0.2s;
+}
+.nav button:hover{
+    transform: translate(5px , 2px);
+}
+/* ------------------------------ End Navbar ------------------------------ */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ------------------------- Start Hero Section ------------------------- */
+
+/* ------------------------- End Hero Section ------------------------- */
