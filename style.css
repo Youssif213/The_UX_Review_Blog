@@ -8,7 +8,7 @@
 }
 
 .section{
-    padding: 100px 0px;
+    padding: 100px 0px ;
 }
 
 .container{
@@ -23,6 +23,10 @@
 *::selection{
     background-color: #FFD15B;
     color: black;
+}
+
+img{
+    width: 100%;
 }
 /* ------------------------------ End General ------------------------------ */
 
@@ -115,40 +119,45 @@
 
 
 /* ------------------------- Start Hero Section ------------------------- */
-.hero-background{
+
+/* --------------- BACKGROUND --------------- */
+.hero-section{
     background-color: #FFF085;
+    padding-bottom: 50px;
+    overflow: auto;
+    position: relative;
+    border-bottom: 3px solid black;
+}
+.bg-shapes{
     width: 100%;
-    height: 800px;
+    height: 100%;
     position: absolute;
     z-index: 0;
-    display: flex;
-    justify-content: space-between;
 }
-
-.shape1{
+.bg-shape1{
     background-color: #E5D877;
-    width: 150px;
-    height: 150px;
+    width: 130px;
+    height: 130px;
     position: absolute;
-    top: 50px;
     left: 50px;
-    transform: rotate(15deg);
+    top: 50px;
+    transform: rotate(10deg);
 }
-.shape2{
+.bg-shape2{
     background-color: #FFDC7D;
     width: 100px;
     height: 100px;
     position: absolute;
-    right: 100px;
-    top: 200px;
+    top: 160px;
+    right: 80px;
     transform: rotate(45deg);
 }
-.shape3{
+.bg-shape3{
     background-color: #E9E591;
-    width: 150px;
-    height: 150px;
+    width: 130px;
+    height: 130px;
     position: absolute;
-    bottom: 90px;
+    bottom: 120px;
     left: 500px;
     transform: rotate(45deg);
 }
@@ -156,15 +165,154 @@
 
 
 
-.hero-section{
-    padding: 200px 0px 100px;
+
+/* --------------- CONTENT --------------- */
+.hero-content{
+    margin-top: 150px;
     position: relative;
-    z-index: 1;
-}
-.hero-section .container{
-    background-color: teal;
-    height: 500px;
-
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
 }
 
+
+
+/* ----- LEFT CONTENT ----- */
+.left-hero{
+    width: 48%;
+}
+.trnd{
+    background-color: black;
+    display: inline-block;
+    padding: 8px 16px;
+    margin-bottom: 24px;
+    border: 2px solid black;
+    box-shadow: 4px 4px 0px black;
+    transform: rotate(-3deg);
+}
+.trnd span{
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 20px;
+}
+
+.hero-txt{
+    margin-bottom: 32px;
+    font-size: 72px;
+    font-weight: 900;
+    line-height: 90px;
+    text-shadow: 4px 4px 0px;
+}
+#hero-txt-red{
+    color: #e7000b;
+}
+#hero-txt-blue{
+    color: #155dfc;
+}
+
+.hero-description{
+    background-color: white;
+    padding: 16px;
+    margin-bottom: 48px;
+    border: 2px solid black;
+    box-shadow: 4px 4px 0px black;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 32px;
+}
+
+.hero-btns{
+    display: flex;
+    gap: 20px;
+    margin-left: 6px;
+}
+.btn-holder{
+    background-color: black;
+}
+.hero-btns .btn{
+    padding: 16px 32px;
+    border: 4px solid black;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    transform: translate(-6px , -6px);
+    transition: 0.3s;
+}
+.hero-btns .btn:hover{
+    transform: translate(0px , 0px);
+}
+.hero-btns .btn1{
+    background-color: black;
+    color: white;
+}
+.hero-btns .btn2{
+    background-color: white;
+}
+
+
+
+
+/* ----- RIGHT CONTENT ----- */
+.right-hero{
+    width: 48%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.hero-right-container{
+    width: 100%;
+    position: relative;
+}
+.hero-img-holder{
+    width: 100%;
+    height: 370px;
+    background-image: url(imgs/hero-img.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    border: 4px solid black;
+    box-shadow: 6px 6px 0px black;
+    transform: rotate(2deg);
+    transition: transform 0.2s;
+}
+.hero-img-holder:hover{
+    transform: translate(-2px , -2px) rotate(2deg);
+}
+.right-hero-badge{
+    background-color: #FB2C36;
+    padding: 8px 16px;
+    border: 2px solid black;
+    box-shadow: 4px 4px 0px black;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+    position: absolute;
+    top: -20px;
+    right: -20px;
+    transform: rotate(15deg);
+}
+
+
+/* MEDIA QUERIES */
+@media screen and (max-width: 1024px) {
+    .container{
+        width: 90%;
+    }
+    .hero-content{
+        flex-direction: column;
+        gap: 50px;
+    }
+    .left-hero{
+        width: 100%;
+    }
+    .right-hero{
+        width: 100%;
+    }
+    .hero-img-holder{
+        transform: rotate(0deg);
+        height: 300px;
+    }
+}
 /* ------------------------- End Hero Section ------------------------- */
