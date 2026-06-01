@@ -179,7 +179,7 @@ img{
 
 /* ----- LEFT CONTENT ----- */
 .left-hero{
-    width: 48%;
+    width: 46%;
 }
 .trnd{
     background-color: black;
@@ -255,7 +255,7 @@ img{
 
 /* ----- RIGHT CONTENT ----- */
 .right-hero{
-    width: 48%;
+    width: 46%;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -316,3 +316,251 @@ img{
     }
 }
 /* ------------------------- End Hero Section ------------------------- */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ------------------------- Start Latest Articles Section ------------------------- */
+/* --------------- Header --------------- */
+#latest-articles .container{
+    background-color: aqua;
+}
+#latest-articles .header{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 48px;
+}
+#latest-articles .header h2{
+    font-size: 48px;
+    font-weight: 900;
+    line-height: 48px;
+}
+#latest-articles .header span{
+    display: inline-block;
+    background-color: black;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+    padding: 8px 16px;
+    box-shadow: 2px 2px 0px black;
+    transform: rotate(3deg);
+}
+
+
+
+
+
+.latest-articles-content{
+    display: flex;
+    justify-content: space-between;
+}
+/* --------------- Left --------------- */
+.left-latest-articles{
+    background-color: tomato;
+    width: 65%;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+.article{
+    background-color: bisque;
+    padding: 32px;
+    border: 4px solid black;
+    box-shadow: 4px 4px 0px black;
+    display: flex;
+    gap: 20px;
+    transition: 0.3s;
+}
+.article:hover{
+    transform: translate(-2px , -2px);
+}
+.article-logo{
+    background-color: rosybrown;
+    width: 200px;
+    height: 130px;
+    border: 2px solid black;
+    position: relative;
+}
+.article-logo img{
+    height: 100%;
+}
+.article-logo span{
+    background-color: #FB2C36;
+    border: 2px solid black;
+    display: inline-block;
+    padding: 4px 8px;
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 16px;
+    position: absolute;
+    right: -10px;
+    top: -10px;
+    transform: rotate(15deg);
+}
+
+
+
+.article-content .badge{
+    display: inline-block;
+    padding: 4px 12px;
+    border: 2px solid black;
+    box-shadow: 3px 3px 0px black;
+    transform: rotate(-2deg);
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 16px;
+    margin-bottom: 12px;
+}
+.article-content h3{
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+    margin-bottom: 12px;
+    transition: 0.3s;
+}
+.article-content p{
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 29px;
+    margin-bottom: 12px;
+}
+.article-post-info{
+    display: flex;
+    justify-content: space-between;
+}
+.article-post-info i{
+    margin-right: 4px;
+}
+.article-post-info span{
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 20px;
+}
+.article-user{
+    margin-right: 50px;
+}
+
+
+.article1:hover h3{
+    color: #E7000B;
+}
+.article2:hover h3{
+    color: #155DFC;
+}
+.article3:hover h3{
+    color: #9810FA;
+}
+
+
+.neo-button { 
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    padding: 16px 48px;
+    margin: auto;
+    background-color: black;
+    border: none;
+    position: relative;
+    box-shadow: 8px 8px 0px black;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.neo-button:hover{
+    transform: translate(8px, 8px);
+    box-shadow: 0px 0px 0px 0px black;
+}
+
+
+
+
+
+
+/* --------------- Right --------------- */
+.right-latest-articles{
+    background-color: teal;
+    width: 32%;
+    align-self: flex-start;
+    position:sticky;
+    top: 80px;
+}
+.trending{
+    background-color: bisque;
+    padding: 32px;
+    border: 4px solid black;
+    box-shadow: 6px 6px 0px black;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.trending h3{
+    font-size: 30px;
+    font-weight: 900;
+    line-height: 36px;
+}
+.trend{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.trend .num{
+    font-size: 36px;
+    font-weight: 900;
+    line-height: 40px;
+}
+.trend .num1{
+    color: #fb2c36;
+}
+.trend .num2{
+    color: #2B7FFF;
+}
+.trend .num3{
+    color: #AD46FF;
+}
+.trend-content h4{
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 28px;
+    transition: color 0.1s ease;
+}
+.trend-content span{
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    color: #525252;
+}
+
+.trend1:hover h4{
+    color: #fb2c36;
+}
+.trend2:hover h4{
+    color: #2B7FFF;
+}
+.trend3:hover h4{
+    color: #AD46FF;
+}
+
+/* -------------------------- End Latest Articles Section -------------------------- */
+
+
+
+
+
+
+
+
+
+
