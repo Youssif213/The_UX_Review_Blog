@@ -297,10 +297,8 @@ img{
 
 /* MEDIA QUERIES */
 @media screen and (max-width: 1024px) {
-    .container{
-        width: 90%;
-    }
     .hero-content{
+        display: flex;
         flex-direction: column;
         gap: 50px;
     }
@@ -334,9 +332,6 @@ img{
 
 /* ------------------------- Start Latest Articles Section ------------------------- */
 /* --------------- Header --------------- */
-#latest-articles .container{
-    background-color: aqua;
-}
 #latest-articles .header{
     display: flex;
     justify-content: space-between;
@@ -369,14 +364,12 @@ img{
 }
 /* --------------- Left --------------- */
 .left-latest-articles{
-    background-color: tomato;
     width: 65%;
     display: flex;
     flex-direction: column;
     gap: 32px;
 }
 .article{
-    background-color: bisque;
     padding: 32px;
     border: 4px solid black;
     box-shadow: 4px 4px 0px black;
@@ -388,7 +381,6 @@ img{
     transform: translate(-2px , -2px);
 }
 .article-logo{
-    background-color: rosybrown;
     width: 200px;
     height: 130px;
     border: 2px solid black;
@@ -491,14 +483,15 @@ img{
 
 /* --------------- Right --------------- */
 .right-latest-articles{
-    background-color: teal;
     width: 32%;
     align-self: flex-start;
     position:sticky;
     top: 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
 }
 .trending{
-    background-color: bisque;
     padding: 32px;
     border: 4px solid black;
     box-shadow: 6px 6px 0px black;
@@ -553,6 +546,71 @@ img{
     color: #AD46FF;
 }
 
+
+
+
+
+
+.categories{
+    padding: 32px;
+    border: 4px solid black;
+    box-shadow: 6px 6px 0px black;
+}
+.categories h4{
+    font-size: 30px;
+    font-weight: 900;
+    line-height: 36px;
+    margin-bottom: 24px;
+}
+.categories .item-holder{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.categories .item{
+    padding: 12px 16px;
+    border: 2px solid black;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+    transition: 0.2s;
+}
+.categories .item:hover{
+    transform: translate(-2px , -2px);
+    box-shadow: 4px 4px 0px black;
+}
+
+.item1 { background-color: #FEF9C2; }
+.item2 { background-color: #DBFCE7; }
+.item3 { background-color: #FCE7F3; }
+.item4 { background-color: #DBEAFE; }
+.item5 { background-color: #F3E8FF; }
+
+.item1:hover { background-color: #FFDF20; }
+.item2:hover { background-color: #7BF1A8; }
+.item3:hover { background-color: #FDA5D5; }
+.item4:hover { background-color: #8EC5FF; }
+.item5:hover { background-color: #DAB2FF; }
+
+
+
+
+
+
+/* --------------- Media Query --------------- */
+@media screen and (max-width: 1024px) {
+    .latest-articles-content{
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+    }
+    .left-latest-articles{
+        width: 100%;
+    }
+    .right-latest-articles{
+        width: 100%;
+    }
+}
 /* -------------------------- End Latest Articles Section -------------------------- */
 
 
