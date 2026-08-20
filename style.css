@@ -305,12 +305,23 @@ img{
     .left-hero{
         width: 100%;
     }
+    .hero-txt span{
+        font-size: 63px;
+        font-weight: 900;
+        line-height: 79px;
+    }
+    .hero-description p{
+        font-size: 21px;
+        font-weight: 500;
+        line-height: 28px;
+    }
+    .hero-btns .btn{
+        font-size: 18px;
+        font-weight: 700;
+        line-height: 25px;
+    }
     .right-hero{
         width: 100%;
-    }
-    .hero-img-holder{
-        transform: rotate(0deg);
-        height: 300px;
     }
 }
 /* ------------------------- End Hero Section ------------------------- */
@@ -622,3 +633,273 @@ img{
 
 
 
+
+
+
+
+/* ------------------------- Start Authors Section ------------------------- */
+#authors{
+    background-color: #FFD230;
+    border-block: 4px solid black;
+    position: relative;
+}
+
+#authors::after{
+    content: "";
+    background-color: #E5BD2B;
+    position: absolute;
+    top: 50px;
+    right: 50px;
+    width: 200px;
+    height: 200px;
+    transform: rotate(45deg);
+}
+#authors::before{
+    content: "";
+    background-color: #FFC131;
+    position: absolute;
+    bottom: 50px;
+    left: 50px;
+    width: 130px;
+    height: 130px;
+    transform: rotate(-15deg);
+}
+
+#authors .section{
+    position: relative;
+    z-index: 10;
+}
+
+.section-header{
+    text-align: center;
+    width: fit-content;
+    margin: auto;
+    margin-bottom: 6rem;
+}
+.section-header::after{
+    content: "";
+    display: inline-block;
+    background-color: black;
+    height: 6px;
+    width: 30%;
+    margin-top: 1rem;
+}
+.section-header h2{
+    font-size: 3rem;
+    line-height: 3rem;
+    font-weight: 900;
+    margin-bottom: 0.5rem;
+}
+.section-header p{
+    color: #525252;
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    font-weight: 600;
+}
+
+
+
+
+
+
+/* Cards */
+.cards{
+    display: flex;
+    gap: 2rem;
+}
+
+#authors .cards .item{
+    position: relative;
+    border: 4px solid black;
+    box-shadow: 6px 6px black;
+    padding: 1.5rem;
+}
+@media (max-width: 767px) {
+    #authors .cards{
+        display: flex;
+        flex-direction: column;
+    }
+    #authors .cards .item{
+        width: 100%;
+    }
+}
+@media (min-width: 768px) and (max-width: 991px) {
+    #authors .cards{
+        flex-wrap: wrap;
+        row-gap: 20px;
+        justify-content: space-between;
+    }
+    #authors .cards .item{
+        width: 47%;
+    }
+}
+
+#authors .item{
+    transition: all 0.2s;
+}
+#authors .item:hover{
+    transform: translate(-3px , -3px);
+}
+
+#authors .item-1{background-color: #FEF9C2;}
+#authors .item-2{background-color: #DBFCE7;}
+#authors .item-3{background-color: #FCE7F3;}
+
+#authors .item .badge{
+    position: absolute;
+    top: 24px;
+    right: 16px;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    line-height: 1rem;
+    font-weight: 700;
+    color: white;
+    padding: 4px 8px;
+    border: 2px solid black;
+}
+#authors .item-1 .badge{
+    background-color: #FB2C36;
+    transform: rotate(15deg);
+}
+#authors .item-2 .badge{
+    background-color: #2B7FFF;
+    transform: rotate(-10deg);
+}
+#authors .item-3 .badge{
+    background-color: #AD46FF;
+    transform: rotate(45deg);
+}
+
+
+#authors .cards .content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+
+#authors .img-holder{
+    width: 40%;
+    border: 4px solid black;
+}
+.author-headline{
+    text-align: center;
+}
+.author-headline h3{
+    font-size: 2rem;
+    line-height: 2rem;
+    font-weight: 900;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    transition: all 0.2s;
+}
+
+
+#authors .item-1:hover h3{
+    color: #E7000B;
+}
+#authors .item-2:hover h3{
+    color: #155DFC;
+}
+#authors .item-3:hover h3{
+    color: #9810FA;
+}
+
+
+.author-headline p{
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.5rem;
+    color: #525252;
+}
+
+.cards .content > p{
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-weight: 400;
+    text-align: center;
+}
+
+.cards .links{
+    display: flex;
+    gap: 2rem;
+}
+.cards .links a{
+    width: 50px;
+    height: 50px;
+    background-color: black;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+}
+.cards .links i{
+    color: white;
+    font-size: 1.5rem;
+}
+
+
+
+.cards .links .twitter-icon{
+    transition: all 0.1s;
+}
+.cards .links .twitter-icon:hover{
+    background-color: #1da1f2;
+    transform: translate(-3px , -3px);
+    box-shadow: 6px 6px black;
+}
+
+.cards .links .linkedin-icon{
+    transition: all 0.1s;
+}
+.cards .links .linkedin-icon:hover{
+    background-color: #155DFC;
+    transform: translate(-3px , -3px);
+    box-shadow: 6px 6px black;
+}
+
+.cards .links .instagram-icon{
+    transition: all 0.1s;
+}
+.cards .links .instagram-icon:hover{
+    background-color: #E60076;
+    transform: translate(-3px , -3px);
+    box-shadow: 6px 6px black;
+}
+
+/* ------------------------- End Authors Section ------------------------- */
+
+
+
+
+
+
+
+
+
+
+
+
+/* ------------------------- Start Community Section ------------------------- */
+#community .content{
+    background-color: teal;
+    display: flex;
+    justify-content: space-between;
+}
+
+#community .content .left{
+    width: 48%;
+    background-color: tomato;
+}
+#community .content .right{
+    width: 48%;
+    background-color: aqua;
+
+}
+
+
+
+
+/* ------------------------- End Community Section ------------------------- */
